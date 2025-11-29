@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vaanya Car Rental – Welcome</title>
+
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: 'Poppins', sans-serif;
+        background: linear-gradient(135deg, #f6d365, #fda085, #fbc2eb, #a18cd1);
+        background-size: 400% 400%;
+        animation: gradientBG 15s ease infinite;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        overflow-x: hidden;
+    }
+
+    @keyframes gradientBG {
+        0% {background-position: 0% 50%;}
+        50% {background-position: 100% 50%;}
+        100% {background-position: 0% 50%;}
+    }
+
+    .welcome-box {
+        background: #fff;
+        padding: 50px 35px 50px 35px;
+        border-radius: 25px;
+        box-shadow: 0 0 50px rgba(255,111,97,0.6);
+        max-width: 700px;
+        text-align: center;
+        border: 3px solid #ffb347;
+        animation: fadeIn 1.5s ease, bounceIn 1.2s ease;
+        position: relative;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(30px);}
+        to { opacity: 1; transform: translateY(0);}
+    }
+
+    @keyframes bounceIn {
+        0%, 20%, 50%, 80%, 100% {transform: translateY(0);}
+        40% {transform: translateY(-15px);}
+        60% {transform: translateY(-7px);}
+    }
+
+    h1 {
+        font-size: 30px;
+        color: #ff6f61;
+        font-weight: 700;
+        margin-bottom: 20px;
+        text-shadow: 2px 2px 6px rgba(0,0,0,0.2);
+    }
+
+    h2 {
+        font-size: 22px;
+        color: #333;
+        margin-bottom: 20px;
+        text-shadow: 1px 1px 3px rgba(0,0,0,0.15);
+    }
+
+    p {
+        font-size: 18px;
+        color: #555;
+        margin: 15px auto;
+        line-height: 1.6;
+    }
+
+    .logo-box {
+        background: #fff;
+        padding: 15px;
+        border-radius: 20px;
+        margin-bottom: 25px;
+        display: inline-block;
+        box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+        border: 2px solid #ff6f61;
+    }
+
+    .logo-box img {
+        width: 120px; /* chota logo */
+        height: auto;
+        border-radius: 12px;
+    }
+
+    .qr-box {
+        margin-top: 20px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+        position: relative;
+    }
+
+    .qr-item {
+        text-align: center;
+        position: relative;
+    }
+
+    .qr-item a img {
+        width: 250px;
+        height: auto;
+        border-radius: 20px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+        transition: transform 0.5s, box-shadow 0.5s;
+        cursor: pointer;
+        border: 3px solid #ff6f61;
+        animation: float 3s ease-in-out infinite;
+    }
+
+    .qr-item a img:hover {
+        transform: scale(1.08);
+        box-shadow: 0 15px 35px rgba(0,0,0,0.35);
+    }
+
+    @keyframes float {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-12px); }
+    }
+
+    .qr-item p {
+        margin-top: 12px;
+        font-weight: 600;
+        font-size: 16px;
+        color: #ff6f61;
+    }
+
+    .thank-you {
+        margin-top: 35px;
+        font-weight: 600;
+        font-size: 20px;
+        color: #ff6f61;
+        text-shadow: 1px 1px 3px rgba(0,0,0,0.1);
+    }
+
+    /* Subtle sparkle effect (1 single floating sparkle) */
+    .sparkle {
+        position: absolute;
+        width: 8px;
+        height: 8px;
+        background: #fff;
+        border-radius: 50%;
+        opacity: 0.8;
+        box-shadow: 0 0 12px rgba(255,255,255,0.8);
+        animation: sparkleAnim 2s linear infinite;
+        top: -10px;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    @keyframes sparkleAnim {
+        0% { transform: translateY(0) scale(1); opacity: 0.8; }
+        50% { transform: translateY(-15px) scale(1.3); opacity: 1; }
+        100% { transform: translateY(0) scale(1); opacity: 0.8; }
+    }
+</style>
+</head>
+
+<body>
+
+<div class="welcome-box">
+    <!-- Logo inside box -->
+    <div class="logo-box">
+        <img src="https://i.postimg.cc/gj3JMpLb/logo.jpg" alt="Vaanya Logo">
+    </div>
+
+    <h1>🌟 Greetings from Vaanya Car Rental 🌟</h1>
+
+    <p>
+        We hope you had a pleasant and comfortable experience with our service.<br>
+        Whenever you have a moment, we kindly request you to share your honest review about your experience.<br><br>
+        Your feedback helps us improve and serve you better 😊
+    </p>
+
+    <h2>⭐ Please Scan & Leave Your Rating ⭐</h2>
+
+    <div class="qr-box">
+        <!-- Subtle sparkle (single decorative) -->
+        <span class="sparkle"></span>
+
+        <!-- JD Rating QR clickable -->
+        <div class="qr-item">
+            <a href="https://jsdl.in/DT-29VEJY8234T_LBQR" target="_blank">
+                <img src="https://i.postimg.cc/HnbxSmc3/jd-rating.jpg" alt="JD Rating QR">
+            </a>
+            <p>JD Rating</p>
+        </div>
+
+        <!-- Google Maps QR clickable -->
+        <div class="qr-item">
+            <a href="https://g.page/r/CQgiuQ9-YE-2EBM/review" target="_blank">
+                <img src="https://i.postimg.cc/cCfHDWgP/map-rating.jpg" alt="Google Maps QR">
+            </a>
+            <p>Google Maps Rating</p>
+        </div>
+    </div>
+
+    <p class="thank-you">
+        Thank you for choosing Vaanya Car Rental.<br>
+        Your Journey, Our Priority 🚗💛
+    </p>
+</div>
+
+</body>
+</html>
+sss
